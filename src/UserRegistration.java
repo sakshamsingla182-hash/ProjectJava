@@ -1,45 +1,45 @@
 
-import java.sql.*;
-import java.util.Scanner;
+// import java.sql.*;
+// import java.util.Scanner;
 
-class UserRegistration {
+// class UserRegistration {
 
-    public static void register(Connection conn, Scanner sc) {
+//     public static void register(Connection conn, Scanner sc) {
 
-        try {
-            System.out.println("\n----- USER REGISTRATION -----");
+//         try {
+//             System.out.println("\n----- USER REGISTRATION -----");
 
-            System.out.print("Enter your name: ");
-            String name = sc.nextLine();
+//             System.out.print("Enter your name: ");
+//             String name = sc.nextLine();
 
-            System.out.print("Enter your email: ");
-            String email = sc.nextLine();
+//             System.out.print("Enter your email: ");
+//             String email = sc.nextLine();
 
-            System.out.print("Enter your password: ");
-            String password = sc.nextLine();
+//             System.out.print("Enter your password: ");
+//             String password = sc.nextLine();
 
-            String query = "INSERT INTO users (name, email, password) VALUES (?, ?, ?)";
+//             String query = "INSERT INTO users (name, email, password) VALUES (?, ?, ?)";
 
-            PreparedStatement pst = conn.prepareStatement(query);
+//             PreparedStatement pst = conn.prepareStatement(query);
 
-            pst.setString(1, name);
-            pst.setString(2, email);
-            pst.setString(3, password);
+//             pst.setString(1, name);
+//             pst.setString(2, email);
+//             pst.setString(3, password);
 
-            int result = pst.executeUpdate();
+//             int result = pst.executeUpdate();
 
-            if (result > 0) {
-                System.out.println("Registration Successful!");
-            }
+//             if (result > 0) {
+//                 System.out.println("Registration Successful!");
+//             }
 
-            pst.close();
+//             pst.close();
 
-        } catch (SQLIntegrityConstraintViolationException e) {
-            System.out.println("This email is already registered!");
+//         } catch (SQLIntegrityConstraintViolationException e) {
+//             System.out.println("This email is already registered!");
 
-        } catch (SQLException e) {
-            System.out.println("Registration Failed!");
-            System.out.println(e.getMessage());
-        }
-    }
-}
+//         } catch (SQLException e) {
+//             System.out.println("Registration Failed!");
+//             System.out.println(e.getMessage());
+//         }
+//     }
+// }

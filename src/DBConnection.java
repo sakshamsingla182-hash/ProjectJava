@@ -1,14 +1,14 @@
 
-import java.sql.*;
+// import java.sql.*;
 
-class DBConnection {
+// class DBConnection {
 
-    public static Connection getConnection() throws SQLException {
+//     public static Connection getConnection() throws SQLException {
 
-        String url = "jdbc:mysql://localhost:3306/voyage_verse_java";
-        String username = "root";
-        String password = "Manshu@18";
+//         String url = "jdbc:mysql://localhost:3306/voyage_verse_java";
+//         String username = "root";
+//         String password = "Manshu@18";
 
-        return DriverManager.getConnection(url, username, password);
-    }
-}
+//         return DriverManager.getConnection(url, username, password);
+//     }
+// }
